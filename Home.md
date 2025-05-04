@@ -8,5 +8,3 @@
 [Building the Server Binary](https://github.com/rwinkhart/libmutton/blob/main/wiki/serverBuild.md)
 
 [Developer Guide](https://github.com/rwinkhart/libmutton/blob/main/wiki/developers.md)
-
-[Known Bugs](https://github.com/rwinkhart/libmutton/blob/main/wiki/bugs.md)
